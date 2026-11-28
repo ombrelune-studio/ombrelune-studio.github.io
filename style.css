@@ -10,6 +10,14 @@ img{max-width:100%}
 .small{font-size:13.5px;color:var(--mute)}
 .small a{color:var(--lime1);font-weight:800}
 
+.bienvenue{display:flex;align-items:center;gap:12px;padding:8px max(48px,env(safe-area-inset-right)) 8px max(48px,env(safe-area-inset-left));background:linear-gradient(90deg,#3a2a10,#5a4012 50%,#3a2a10);border-bottom:2px solid var(--gold);color:#fff3cf;font-size:15px}
+.bienvenue[hidden]{display:none}
+.bienvenue img{width:40px;height:auto;flex:none;filter:drop-shadow(0 2px 4px rgba(0,0,0,.5))}
+.bienvenue p{margin:0;flex:1;min-width:0}
+.bienvenue b{color:var(--gold);font-family:"Lilita One",sans-serif;font-weight:400;font-size:18px;margin-right:6px}
+.bienvenue a{font-weight:800;color:#ffd9a0;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+.bienvenue button{flex:none;background:none;border:0;color:#fff3cf;font-size:18px;cursor:pointer;padding:4px 8px;border-radius:8px}
+.bienvenue button:hover{background:rgba(255,255,255,.12)}
 .nav{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:22px;padding:12px max(48px,env(safe-area-inset-right)) 12px max(48px,env(safe-area-inset-left));font-weight:800;font-size:15px;color:var(--mute);background:rgba(20,10,38,.85);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .nav .br{display:flex;align-items:center;gap:9px;color:var(--ink);font-family:"Lilita One",sans-serif;font-weight:400;font-size:20px;margin-right:auto}
 .nav .lk:hover{color:var(--ink)}
@@ -133,6 +141,7 @@ footer a{color:var(--ink);font-weight:800}
   .feat{grid-template-columns:1fr}
   .cls{gap:8px;grid-template-columns:repeat(3,minmax(0,1fr))}.cls a{padding:6px 4px 12px}.cls img{height:120px}.cls i{font-size:9.5px;letter-spacing:.03em}.cls b{font-size:18px}.cls span{display:none}
   .sslogo{width:190px}
+  .bienvenue{padding:8px 12px;font-size:14px}.bienvenue img{width:32px}.bienvenue b{display:block;font-size:16px}
   .also{padding:20px}.also-tx h2{font-size:36px}.pop{width:110px;right:-6px}
   .nw{grid-template-columns:1fr}
   .disc{flex-direction:column;text-align:center}
