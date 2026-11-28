@@ -65,7 +65,7 @@
   // Classement Diablofus en direct. À activer (true) quand le serveur de Diablofus autorise cette page
   // (en-tête Access-Control-Allow-Origin), sinon le navigateur bloque la demande et affiche une erreur.
   const CLASSEMENT = true;
-  const CL = { iop: "Iop", cra: "Crâ", osamodas: "Osamodas", sacrieur: "Sacrieur" };
+  const CL = { iop: "Iop", cra: "Crâ", osamodas: "Osamodas", sacrieur: "Sacrieur", forgelance: "Forgelance", eniripsa: "Eniripsa", enutrof: "Enutrof", ecaflip: "Écaflip", sadida: "Sadida", ouginak: "Ouginak" };
   if (CLASSEMENT) fetch("https://api.diablofus.com/classement")
     .then((r) => r.json())
     .then((d) => {
