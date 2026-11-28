@@ -80,10 +80,10 @@ h2{font-size:38px;margin:0 0 18px;line-height:1.1;text-wrap:balance}
 .pop{position:absolute;right:-14px;bottom:-24px;width:150px;filter:drop-shadow(0 8px 10px rgba(0,0,0,.6));transition:transform .25s}
 .also:hover .pop{transform:translateY(-8px) rotate(-4deg)}
 .next{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);transform:rotate(.6deg);background:linear-gradient(var(--bg2),var(--bg2)) padding-box,linear-gradient(135deg,#ffd23f,#5ab0ff,#ffd23f) border-box}
-.next .also-tx h2{color:var(--gold)}
+.next .also-tx h2{line-height:0}
+.sslogo{width:240px;height:auto;filter:drop-shadow(0 8px 14px rgba(0,0,0,.45))}
 .next .badge{background:#5ab0ff;box-shadow:0 4px 0 #2c6fb3;color:#0e2240}
-.next .also-img>img:first-child{image-rendering:pixelated}
-.next .small{margin:0}
+
 
 .nw{display:grid;grid-template-columns:1fr 1fr;gap:24px}
 .nc{background:var(--bg2);border-radius:16px;padding:18px 20px;border-top:5px solid var(--ac);min-width:0}
@@ -132,6 +132,7 @@ footer a{color:var(--ink);font-weight:800}
   h2{font-size:30px}
   .feat{grid-template-columns:1fr}
   .cls{gap:8px;grid-template-columns:repeat(3,minmax(0,1fr))}.cls a{padding:6px 4px 12px}.cls img{height:120px}.cls i{font-size:9.5px;letter-spacing:.03em}.cls b{font-size:18px}.cls span{display:none}
+  .sslogo{width:190px}
   .also{padding:20px}.also-tx h2{font-size:36px}.pop{width:110px;right:-6px}
   .nw{grid-template-columns:1fr}
   .disc{flex-direction:column;text-align:center}
