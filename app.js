@@ -16,6 +16,13 @@
   show.addEventListener("mouseenter", () => (pause = true)); show.addEventListener("mouseleave", () => (pause = false));
   go(0); restart();
 
+  // Bandeau de bienvenue pour les joueurs qui arrivent depuis Sac sans Fond (?depuis=sac-sans-fond), sans faire défiler la page.
+  const bv = $("bienvenue");
+  if (bv && new URLSearchParams(location.search).get("depuis") === "sac-sans-fond") {
+    bv.hidden = false;
+    $("bienvenueX").onclick = () => (bv.hidden = true);
+  }
+
   // Lien de Diablofus à copier sur téléphone.
   const cl = $("copyLink");
   if (cl) cl.onclick = () => {
